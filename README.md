@@ -16,7 +16,7 @@ I specialize in blending design with functionality to create impactful solutions
 - **Languages:** PHP, JavaScript, Python, HTML, CSS  
 - **Frameworks:** Laravel, Flask , Node.js, express.js, nestjs, ionic
 - **CMS:** WordPress, Custom CMS  
-- **Databases:** MySQL, MongoDB  
+- **Databases:** MySQL, PostgreSQL  
 - **Tools:** Git, Photoshop, CorelDraw, canva, VSCode  
 - **APIs:** RESTful, JSON, AJAX, Open AI 
 
